@@ -11,7 +11,7 @@ class Portlet extends Widget
     public $headerOptions = [];
     public $bodyOptions = [];
 
-    public function init()
+    public function init(): void
     {
         parent::init();
         Html::addCssClass($this->options, 'portlet');
